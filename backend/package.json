@@ -1,0 +1,28 @@
+{
+  "name": "padepokan-suhu-aiceng-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Padepokan SUHU AICENG",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo 'No build step required'",
+    "backup": "node backup.js create",
+    "backup:list": "node backup.js list",
+    "backup:restore": "node backup.js restore"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.2.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "prisma": "^7.2.0",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
